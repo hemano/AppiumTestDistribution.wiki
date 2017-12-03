@@ -1,6 +1,7 @@
 Now users will be able to run parallel tests on Safari across iOS devices and sequential tests on simulators.
 
-Note: Parallel run on simulators is not possible temporarily because of an XCode issue [Probably: Error: simctl error running 'boot': An error was encountered processing the command (domain=com.apple.CoreSimulator.SimError, code=164):]
+Note: Parallel run on simulators is not possible temporarily because of a Safari Parallel Run Issue https://github.com/appium/appium/issues/9209
+
 
 Xcode: Version 9.1 (9B55)
 

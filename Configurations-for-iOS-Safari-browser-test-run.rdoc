@@ -6,7 +6,7 @@ Note: Parallel run on simulators is not possible temporarily because of a Safari
 Xcode: Version 9.1 (9B55)
 
 Configuration for real device:
-
+```
   [
     {
       "iOS": {
@@ -29,9 +29,9 @@ Configuration for real device:
       }
     }
   ]
-
+```
 Configuration for Simulators:
-
+```
   [ 
     {
       "iOS": {
@@ -60,5 +60,6 @@ Configuration for Simulators:
       ]
     }
   ]
+```
 Note: Check the simulators version. The property "OS" should match else you might get the error
   java.lang.RuntimeException: Device Not found with deviceName-iPhone 6 osVersion-11.0 osType-iOS

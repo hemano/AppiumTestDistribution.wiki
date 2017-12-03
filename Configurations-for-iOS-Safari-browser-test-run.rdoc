@@ -31,7 +31,7 @@ Configuration for real device:
 
 Configuration for Simulators:
 
-[ 
+  [ 
     {
       "iOS": {
         "platformName": "iOS",
